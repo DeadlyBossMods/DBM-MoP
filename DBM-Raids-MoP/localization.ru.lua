@@ -207,7 +207,7 @@ L:SetWarningLocalization({
 
 L:SetTimerLocalization{
 	timerDestabalize		= "Дестабилизация (%2$d) : %1$s",
-	timerAmberExplosionAMCD	= "Восст. Взрыв: Чудовище"
+	timerAmberExplosionAMCD	= "Восст. взрыв: Чудовище"
 }
 
 L:SetOptionLocalization({
@@ -298,7 +298,7 @@ L:SetWarningLocalization({
 })
 
 L:SetTimerLocalization({
-	timerSpecialCD	= "Восст. Спецспособность (%d)"
+	timerSpecialCD	= "Восст. спецспособность (%d)"
 })
 
 L:SetOptionLocalization({
@@ -325,8 +325,8 @@ L:SetWarningLocalization({
 
 L:SetTimerLocalization({
 	timerSpecialAbilityCD	= "След. спецспособность",
-	timerSpoHudCD			= "Восст. Страх/изводень",
-	timerSpoStrCD			= "Восст. Изводень/клив",
+	timerSpoHudCD			= "Восст. страх/изводень",
+	timerSpoStrCD			= "Восст. изводень/клив",
 	timerHudStrCD			= "Восст. Страх/клив"
 })
 
@@ -624,7 +624,7 @@ L:SetWarningLocalization({
 })
 
 L:SetTimerLocalization({
-	timerConduitCD	= "Восст. Первый проводник"
+	timerConduitCD	= "Восст. первый проводник"
 })
 
 L:SetOptionLocalization({
