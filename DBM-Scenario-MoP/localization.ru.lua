@@ -86,7 +86,7 @@ L = DBM:GetModLocalization("d504")
 L = DBM:GetModLocalization("d616")
 
 L:SetTimerLocalization({
-	timerAddsCD	= "Восст. Призыв аддов"
+	timerAddsCD	= "Восст. призыв аддов"
 })
 
 L:SetOptionLocalization({
@@ -164,7 +164,7 @@ L:SetWarningLocalization({
 })
 
 L:SetTimerLocalization({
-	timerLostSoulsCD	= "Восст. Заблудшие души"
+	timerLostSoulsCD	= "Восст. заблудшие души"
 })
 
 L:SetOptionLocalization({
