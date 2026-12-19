@@ -324,7 +324,7 @@ L:SetWarningLocalization({
 })
 
 L:SetTimerLocalization({
-	timerSpecialAbilityCD	= "След. Спецспособность",
+	timerSpecialAbilityCD	= "След. спецспособность",
 	timerSpoHudCD			= "Восст. Страх/изводень",
 	timerSpoStrCD			= "Восст. Изводень/клив",
 	timerHudStrCD			= "Восст. Страх/клив"
@@ -366,7 +366,7 @@ L:SetWarningLocalization({
 })
 
 L:SetTimerLocalization({
-	timerDoor	= "След. Ворота племени",
+	timerDoor	= "След. ворота племени",
 	timerAdds	= "След. %s"
 })
 
@@ -432,7 +432,7 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization(821)
 
 L:SetTimerLocalization({
-	timerBreathsCD	= "След. Дыхание"
+	timerBreathsCD	= "След. дыхание"
 })
 
 L:SetOptionLocalization({
@@ -596,8 +596,8 @@ L:SetWarningLocalization({
 })
 
 L:SetTimerLocalization({
-	timerDayCD	= "След. Дневная фаза",
-	timerDuskCD	= "След. Фаза сумерек"
+	timerDayCD	= "След. дневная фаза",
+	timerDuskCD	= "След. фаза сумерек"
 })
 
 L:SetOptionLocalization({
@@ -724,8 +724,8 @@ L:SetWarningLocalization({
 })
 
 L:SetTimerLocalization({
-	timerTowerCD		= "След. Башня",
-	timerTowerGruntCD	= "След. Рубака у башни"
+	timerTowerCD		= "След. башня",
+	timerTowerGruntCD	= "След. рубака у башни"
 })
 
 L:SetOptionLocalization({
