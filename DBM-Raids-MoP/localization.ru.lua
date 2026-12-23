@@ -510,7 +510,7 @@ L = DBM:GetModLocalization(818)
 
 L:SetWarningLocalization({
 	warnBeamNormal				= "Лучи — |cffff0000красный|r: >%s<, |cff0000ffсиний|r: >%s<",
-	warnBeamHeroic				= "Лучи — |cffff0000красный|r: >%s<, |cff0000ffсиний|r: >%s<, |cffffff00желтый|r: >%s<",
+	warnBeamHeroic				= "Лучи — |cffff0000красный|r: >%s<, |cff0000ffсиний|r: >%s<, |cffffff00жёлтый|r: >%s<",
 	warnAddsLeft				= "Туманов осталось: %d",
 	specWarnBlueBeam			= "Синий луч на Вас — не двигайтесь!",
 	specWarnFogRevealed			= "%s обнаружен!",
@@ -580,7 +580,7 @@ L:SetWarningLocalization({
 L:SetOptionLocalization({
 	warnDeadZone			= DBM_CORE_L.AUTO_ANNOUNCE_OPTIONS.spell:format(137229),
 	SetIconOnLightningStorm	= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(136192),
-	RangeFrame				= "Динамическое окно проверки дистанции (10 м)<br/>Показывает, когда слишком много игроков стоит рядом",
+	RangeFrame				= "Динамическое окно проверки дистанции (10 м)<br/>Показывает, когда слишком много игроков стоят рядом",
 	InfoFrame				= "Инфофрейм для игроков с $spell:136193"
 })
 
