@@ -14,9 +14,9 @@ L:SetWarningLocalization({
 })
 
 L:SetOptionLocalization({
-	SpecWarnOverloadSoon		= "Показывать спецпредупреждение перед насыщением",
-	specWarnBreakJasperChains	= "Показывать спецпредупреждение, когда можно разорвать $spell:130395",
-	InfoFrame					= "Показывать информационное окно с энергией боссов, окаменением игроков и какой босс кастует окаменение"
+	SpecWarnOverloadSoon		= "Спецпредупреждение перед насыщением",
+	specWarnBreakJasperChains	= "Спецпредупреждение, когда можно разорвать $spell:130395",
+	InfoFrame					= "Инфофрейм: энергия боссов, окаменение игроков и кто его кастует"
 })
 
 L:SetMiscLocalization({
@@ -34,9 +34,9 @@ L:SetWarningLocalization({
 })
 
 L:SetOptionLocalization({
-	WarnPhase			= "Показывать предупреждение о смене фаз",
-	specWarnBarrierNow	= "Показывать спецпредупреждение, когда Вам необходимо использовать $spell:115817 (только в режиме ЛФР)",
-	RangeFrame	= DBM_CORE_L.AUTO_RANGE_OPTION_TEXT_SHORT:format("6") .. " во время аркан-фазы",
+	WarnPhase			= "Предупреждение о смене фаз",
+	specWarnBarrierNow	= "Спецпредупреждение, когда нужен $spell:115817 (только ЛФР)",
+	RangeFrame			= DBM_CORE_L.AUTO_RANGE_OPTION_TEXT_SHORT:format("6") .. " во время аркан-фазы",
 	SetIconOnWS			= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(116784),
 	SetIconOnAR			= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(116417)
 })
@@ -77,9 +77,9 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	DarknessSoon	= "Производить 5-секундный отсчет для $spell:117697",
-	timerUSRevive	= "Отсчет времени до формирования $spell:117506",
-	timerRainOfArrowsCD = DBM_CORE_L.AUTO_TIMER_OPTIONS.cd:format(118122),
+	DarknessSoon		= "5-секундный отсчёт для $spell:117697",
+	timerUSRevive		= "Таймер формирования $spell:117506",
+	timerRainOfArrowsCD	= DBM_CORE_L.AUTO_TIMER_OPTIONS.cd:format(118122),
 	RangeFrame			= DBM_CORE_L.AUTO_RANGE_OPTION_TEXT_SHORT:format("8")
 })
 
@@ -97,8 +97,8 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	specWarnDespawnFloor	= "Показывать спецпредупреждение перед исчезновением пола",
-	timerDespawnFloor		= "Отсчет времени до исчезновения пола",
+	specWarnDespawnFloor	= "Спецпредупреждение перед исчезновением пола",
+	timerDespawnFloor		= "Таймер исчезновения пола",
 	SetIconOnDestabilized	= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(132222)
 })
 
@@ -108,9 +108,9 @@ L:SetOptionLocalization({
 L = DBM:GetModLocalization(677)
 
 L:SetOptionLocalization({
-	InfoFrame		= "Показывать информационное окно для игроков с $spell:116525",
-	CountOutCombo	= "Отсчитывать количество кастов $journal:5673<br/>Примечание: в настоящее время доступен только женский голос.",
-	ArrowOnCombo	= "Показывать стрелку DBM во время $journal:5673<br/>Примечание: подразумевается, что танк стоит перед боссом, а все остальные - позади."
+	InfoFrame		= "Инфофрейм для игроков с $spell:116525",
+	CountOutCombo	= "Отсчитывать касты $journal:5673<br/>Примечание: пока доступен только женский голос.",
+	ArrowOnCombo	= "Стрелка DBM во время $journal:5673<br/>Примечание: танк стоит перед боссом, остальные — позади."
 })
 
 L:SetMiscLocalization({
@@ -134,11 +134,11 @@ L:SetWarningLocalization({
 })
 
 L:SetOptionLocalization({
-	warnEcho			= "Показывать предупреждение о появлении Эха",
-	warnEchoDown		= "Показывать предупреждение, когда Эхо будет побеждено",
+	warnEcho			= "Предупреждение о появлении Эха",
+	warnEchoDown		= "Предупреждение, когда Эхо повержено",
 	specwarnAttenuation	= DBM_CORE_L.AUTO_SPEC_WARN_OPTIONS.spell:format(127834),
-	specwarnPlatform	= "Показывать спецпредупреждение, когда босс меняет платформу",
-	ArrowOnAttenuation	= "Показывать стрелку DBM во время $spell:127834, чтобы указать в каком направлении двигаться",
+	specwarnPlatform	= "Спецпредупреждение при смене платформы боссом",
+	ArrowOnAttenuation	= "Стрелка DBM во время $spell:127834 (куда двигаться)",
 	MindControlIcon		= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(122740)
 })
 
@@ -168,7 +168,7 @@ L:SetWarningLocalization({
 
 L:SetOptionLocalization({
 	warnCrush		= DBM_CORE_L.AUTO_ANNOUNCE_OPTIONS.spell:format(122774),
-	specwarnUnder	= "Показывать спецпредупреждение, когда Вы стоите под боссом",
+	specwarnUnder	= "Спецпредупреждение, когда Вы под боссом",
 	PheromonesIcon	= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(122835)
 })
 
@@ -194,37 +194,37 @@ L = DBM:GetModLocalization(737)
 
 L:SetWarningLocalization({
 	warnReshapeLife				= "%s на >%s< (%d)",
-	warnReshapeLifeTutor		= "1: Сбить каст/продебаффать цель (используйте это на боссе, чтобы настакать дебафф), 2: Сбить себе каст, когда кастуется Янтарный взрыв, 3: Восстановить силу воли, когда ее мало (используйте в основном на 3-й фазе), 4: Выйти (только на 1-й и 2-й фазе)",
+	warnReshapeLifeTutor		= "1: Прервать каст/повесить дебафф на цель (на боссе — для стаков), 2: Прервать свой каст Янтарного взрыва, 3: Восстановить силу воли (в основном на 3-й фазе), 4: Выйти (только на 1-й и 2-й фазе)",
 	warnAmberExplosion			= ">%s< кастует %s",
-	warnAmberExplosionAM		= "Янтарное чудовище кастует Янтарный взрыв - Сбейте!",--personal warning.
+	warnAmberExplosionAM		= "Янтарное чудовище кастует Янтарный взрыв — сбейте!",
 	warnInterruptsAvailable		= "Сбить %s могут: >%s<",
-	warnWillPower				= "Текущая сила воли: %s",
-	specwarnWillPower			= "Низкая сила воли! - выйдите или поглотите лужу",
+	warnWillPower				= "Сила воли: %s",
+	specwarnWillPower			= "Мало силы воли! Выйдите или поглотите лужу",
 	specwarnAmberExplosionYou	= "Сбейте СВОЙ %s!",--Struggle for Control interrupt.
-	specwarnAmberExplosionAM	= "%s: Прервать %s!",--Amber Montrosity
-	specwarnAmberExplosionOther	= "%s: Прервать %s!"--Mutated Construct
+	specwarnAmberExplosionAM	= "%s: сбейте %s!",--Amber Montrosity
+	specwarnAmberExplosionOther	= "%s: сбейте %s!"--Mutated Construct
 })
 
 L:SetTimerLocalization{
 	timerDestabalize		= "Дестабилизация (%2$d) : %1$s",
-	timerAmberExplosionAMCD	= "Восст. Взрыв: Чудовище"
+	timerAmberExplosionAMCD	= "Восст. взрыв: Чудовище"
 }
 
 L:SetOptionLocalization({
 	warnReshapeLife				= DBM_CORE_L.AUTO_ANNOUNCE_OPTIONS.target:format(122784),
-	warnReshapeLifeTutor		= "Показывать назначение способностей у Мутировавшего организма",
-	warnAmberExplosion			= "Показывать предупреждение (с источником) о начале применения $spell:122398",
-	warnAmberExplosionAM		= "Персональное предупреждение о начале применения $spell:122398 (для прерывания)",
+	warnReshapeLifeTutor		= "Показывать назначение способностей Мутировавшего конструкта",
+	warnAmberExplosion			= "Предупреждение (с источником) о начале каста $spell:122398",
+	warnAmberExplosionAM		= "Персональное предупреждение о касте $spell:122398 (для прерывания)",
 	warnInterruptsAvailable		= "Показывать, кто может сбить $spell:122402",
-	warnWillPower				= "Предупреждать об уровне силы воли на 80, 50, 30, 10 и 4.",
-	specwarnWillPower			= "Показывать спецпредупреждение, когда уровень силы воли слишком низкий",
-	specwarnAmberExplosionYou	= "Показывать спецпредупреждение для прерывания своего $spell:122398",
-	specwarnAmberExplosionAM	= "Показывать спецпредупреждение для прерывания $spell:122402 у Янтарного чудовища",
-	specwarnAmberExplosionOther	= "Показывать спецпредупреждение для прерывания $spell:122398 у Мутировавшего организма",
+	warnWillPower				= "Предупреждать о силе воли на 80, 50, 30, 10 и 4",
+	specwarnWillPower			= "Спецпредупреждение при низкой силе воли",
+	specwarnAmberExplosionYou	= "Спецпредупреждение о прерывании своего $spell:122398",
+	specwarnAmberExplosionAM	= "Спецпредупреждение о прерывании $spell:122402 у Янтарного чудовища",
+	specwarnAmberExplosionOther	= "Спецпредупреждение о прерывании $spell:122398 у Мутировавшего конструкта",
 	timerDestabalize			= DBM_CORE_L.AUTO_TIMER_OPTIONS.target:format(123059),
-	timerAmberExplosionAMCD		= "Отсчет времени до следующего $spell:122402 у Янтарного чудовища",
-	InfoFrame					= "Показывать информационное окно для игроков с низким уровнем силы воли",
-	FixNameplates				= "Автоматически отключать мешающие индикаторы здоровья во время построения<br/>(восстанавливает настройки после выхода из боя)"
+	timerAmberExplosionAMCD		= "Таймер $spell:122402 у Янтарного чудовища",
+	InfoFrame					= "Инфофрейм для игроков с низкой силой воли",
+	FixNameplates				= "Автоматически отключать мешающие индикаторы здоровья, пока Вы в конструкте<br/>(настройки восстанавливаются после боя)"
 })
 
 L:SetMiscLocalization({
@@ -237,12 +237,12 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization(743)
 
 L:SetWarningLocalization({
-	warnAmberTrap	= "Прогресс создания Янтарной ловушки: (%d/5)"
+	warnAmberTrap	= "Янтарная ловушка: %d/5"
 })
 
 L:SetOptionLocalization({
-	warnAmberTrap	= "Показывать предупреждение (с прогрессом) при создании $spell:125826",
-	InfoFrame		= "Показывать информационное окно для игроков с $spell:125390",
+	warnAmberTrap		= "Предупреждение (с прогрессом) о создании $spell:125826",
+	InfoFrame			= "Инфофрейм для игроков с $spell:125390",
 	RangeFrame			= DBM_CORE_L.AUTO_RANGE_OPTION_TEXT:format(5, 123735),
 	StickyResinIcons	= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(124097),
 	HeartOfFearIcon		= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(123845)
@@ -259,7 +259,7 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization("HoFTrash")
 
 L:SetGeneralLocalization({
-	name	= "Трэш: Сердца Страха"
+	name	= "Трэш: Сердце Страха"
 })
 
 ------------
@@ -273,8 +273,8 @@ L:SetWarningLocalization({
 })
 
 L:SetOptionLocalization({
-	warnGroupOrder		= "Объявлять ротацию для $spell:118191<br/>(В настоящее время поддерживается только стратегия для 25 человек: 5,2,2,2, и т.д.)",
-	specWarnYourGroup	= "Показывать спецпредупреждение, когда Ваша группа должна получить $spell:118191<br/>(Только для 25 человек)",
+	warnGroupOrder		= "Объявлять ротацию для $spell:118191<br/>(пока только стратегия для 25 чел.: 5,2,2,2 и т.д.)",
+	specWarnYourGroup	= "Спецпредупреждение, когда Ваша группа должна получить $spell:118191<br/>(только 25 чел.)",
 	RangeFrame			= DBM_CORE_L.AUTO_RANGE_OPTION_TEXT:format(8, 111850) .. "<br/>(Показывает всех, если на Вас дебафф, иначе только игроков с дебаффом)",
 	SetIconOnPrison		= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(117436)
 })
@@ -298,12 +298,12 @@ L:SetWarningLocalization({
 })
 
 L:SetTimerLocalization({
-	timerSpecialCD	= "Восст. Спецспособность (%d)"
+	timerSpecialCD	= "Восст. спецспособность (%d)"
 })
 
 L:SetOptionLocalization({
-	warnHideOver	= "Показывать предупреждение о появлении босса после $spell:123244",
-	timerSpecialCD	= "Отсчет времени до следующей спецспособности",
+	warnHideOver	= "Предупреждение о появлении босса после $spell:123244",
+	timerSpecialCD	= "Таймер следующей спецспособности",
 	RangeFrame		= DBM_CORE_L.AUTO_RANGE_OPTION_TEXT:format(3, 123121) .. "<br/>(Показывает всех во время $spell:123244, иначе только танков)"
 })
 
@@ -320,22 +320,22 @@ L:SetWarningLocalization({
 	MoveForward					= "Пробегите через босса",
 	MoveRight					= "Перейдите направо",
 	MoveBack					= "Вернитесь назад",
-	specWarnBreathOfFearSoon	= "Скоро дыхание страха - зайдите в конус света!"
+	specWarnBreathOfFearSoon	= "Скоро Дыхание страха - зайдите в конус света!"
 })
 
 L:SetTimerLocalization({
-	timerSpecialAbilityCD	= "След. Спецспособность",
-	timerSpoHudCD			= "Восст. Страх / Изводень",
-	timerSpoStrCD			= "Восст. Изводень / Клив",
-	timerHudStrCD			= "Восст. Страх / Клив"
+	timerSpecialAbilityCD	= "След. спецспособность",
+	timerSpoHudCD			= "Восст. страх/изводень",
+	timerSpoStrCD			= "Восст. изводень/клив",
+	timerHudStrCD			= "Восст. Страх/клив"
 })
 
 L:SetOptionLocalization({
 	warnThrash					= DBM_CORE_L.AUTO_ANNOUNCE_OPTIONS.spell:format(131996),
-	warnBreathOnPlatform		= "Показывать предупреждение о $spell:119414, когда Вы на платформе<br/>(Не рекомендуется, для лидера рейда)",
+	warnBreathOnPlatform		= "Предупреждение о $spell:119414, когда Вы на платформе<br/>(не рекомендуется, для лидера рейда)",
 	specWarnBreathOfFearSoon	= "Заранее предупреждать о $spell:119414, если на Вас нет баффа $spell:117964",
-	specWarnMovement			= "Показывать спецпредупреждение, указывающее, куда двигаться, когда произносится $spell:120047<br/>(На основе общей стратегии позиционирования)",
-	timerSpecialAbility			= "Отсчет времени до применения следующей спецспособности",
+	specWarnMovement			= "Спецпредупреждение, куда двигаться при $spell:120047<br/>(по общей стратегии позиционирования)",
+	timerSpecialAbility			= "Таймер следующей спецспособности",
 	RangeFrame					= DBM_CORE_L.AUTO_RANGE_OPTION_TEXT:format(2, 119519),
 	SetIconOnHuddle				= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(120629)
 })
@@ -346,11 +346,11 @@ L:SetOptionLocalization({
 L = DBM:GetModLocalization(827)
 
 L:SetWarningLocalization({
-	specWarnWaterMove	= "Скоро %s - выйдите из Проводящей воды!"
+	specWarnWaterMove	= "Скоро %s — выйдите из проводящей воды!"
 })
 
 L:SetOptionLocalization({
-	specWarnWaterMove	= "Показывать спецпредупреждение, если Вы стоите в $spell:138470<br/>(В том случае, если скоро $spell:137313 или спадает дебафф $spell:138732)",
+	specWarnWaterMove	= "Спецпредупреждение, если Вы в $spell:138470<br/>(когда скоро $spell:137313 или спадает $spell:138732)",
 	RangeFrame			= DBM_CORE_L.AUTO_RANGE_OPTION_TEXT_SHORT:format("8/4")
 })
 
@@ -366,17 +366,17 @@ L:SetWarningLocalization({
 })
 
 L:SetTimerLocalization({
-	timerDoor	= "Следующие ворота племени",
-	timerAdds	= "Следующие %s"
+	timerDoor	= "След. ворота племени",
+	timerAdds	= "След. %s"
 })
 
 L:SetOptionLocalization({
-	warnAdds				= "Показывать предупреждение, когда спрыгивают новые адды",
-	warnOrbofControl		= "Показывать предупреждение о появлении $journal:7092",
-	specWarnOrbofControl	= "Показывать спецпредупреждение о появлении $journal:7092",
-	timerDoor				= "Отсчёт времени до следующей фазы ворот племени",
-	timerAdds				= "Отсчёт времени до спрыгивания следующих аддов",
-	SetIconOnAdds			= "Устанавливать метки на аддов, спрыгивающих с балкона",
+	warnAdds				= "Предупреждение о спрыгивании новых аддов",
+	warnOrbofControl		= "Предупреждение о появлении $journal:7092",
+	specWarnOrbofControl	= "Спецпредупреждение о появлении $journal:7092",
+	timerDoor				= "Таймер следующей фазы ворот племени",
+	timerAdds				= "Таймер спрыгивания следующих аддов",
+	SetIconOnAdds			= "Метки на аддов, спрыгивающих с балкона",
 	RangeFrame				= DBM_CORE_L.AUTO_RANGE_OPTION_TEXT:format(5, 136480),
 	SetIconOnCharge			= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(136769)
 })
@@ -392,14 +392,14 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization(816)
 
 L:SetWarningLocalization({
-	specWarnPossessed	= "%s на %s - переключитесь"
+	specWarnPossessed	= "%s на %s — переключитесь"
 })
 
 L:SetOptionLocalization({
 	warnPossessed		= DBM_CORE_L.AUTO_ANNOUNCE_OPTIONS.target:format(136442),
 	specWarnPossessed	= DBM_CORE_L.AUTO_SPEC_WARN_OPTIONS.switch:format(136442),
 	RangeFrame			= DBM_CORE_L.AUTO_RANGE_OPTION_TEXT_SHORT:format(5),
-	AnnounceCooldowns	= "Отсчитывать (до 3), какой сейчас каст $spell:137166 для рейдовых кулдаунов",
+	AnnounceCooldowns	= "Отсчитывать (до 3) касты $spell:137166 для рейдовых кулдаунов",
 	SetIconOnBitingCold	= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(136992),
 	SetIconOnFrostBite	= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(136922)
 })
@@ -416,10 +416,10 @@ L:SetWarningLocalization({
 
 L:SetOptionLocalization({
 	warnKickShell			= DBM_CORE_L.AUTO_ANNOUNCE_OPTIONS.spell:format(134031),
-	specWarnCrystalShell	= "Показывать спецпредупреждение, когда на Вас нет дебаффа $spell:137633 и более 90% здоровья",
-	InfoFrame				= "Показывать информационное окно для игроков без $spell:137633",
-	ClearIconOnTurtles		= "Убирать метки с $journal:7129, когда активируется $spell:133971",
-	AnnounceCooldowns		= "Подсчитывать, какой $spell:134920 применяется для восстановления способностей рейда"
+	specWarnCrystalShell	= "Спецпредупреждение, когда нет дебаффа $spell:137633 и здоровье выше 90%",
+	InfoFrame				= "Инфофрейм для игроков без $spell:137633",
+	ClearIconOnTurtles		= "Убирать метки с $journal:7129 при активации $spell:133971",
+	AnnounceCooldowns		= "Подсчёт кастов $spell:134920 для кулдаунов рейда"
 })
 
 L:SetMiscLocalization({
@@ -432,20 +432,20 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization(821)
 
 L:SetTimerLocalization({
-	timerBreathsCD	= "Следующее дыхание"
+	timerBreathsCD	= "След. дыхание"
 })
 
 L:SetOptionLocalization({
-	timerBreaths			= "Отсчёт времени до следующего дыхания",
+	timerBreaths			= "Таймер следующего дыхания",
 	SetIconOnCinders		= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(139822),
 	SetIconOnTorrentofIce	= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(139889),
-	AnnounceCooldowns		= "Подсчитывать, какое $spell:139458 применяется для восстановления способностей рейда",
+	AnnounceCooldowns		= "Подсчёт кастов $spell:139458 для кулдаунов рейда",
 	Never					= "Никогда",
 	Every					= "Каждый (последовательно)",
-	EveryTwo				= "Восстановление способности, каждый 2-й",
-	EveryThree				= "Восстановление способности, каждый 3-й",
-	EveryTwoExcludeDiff		= "Восстановление способности, каждый 2-й (искл. $spell:139993)",
-	EveryThreeExcludeDiff	= "Восстановление способности, каждый 3-й (искл. $spell:139993)"
+	EveryTwo				= "Каждый 2-й каст",
+	EveryThree				= "Каждый 3-й каст",
+	EveryTwoExcludeDiff		= "Каждый 2-й каст (искл. $spell:139993)",
+	EveryThreeExcludeDiff	= "Каждый 3-й каст (искл. $spell:139993)"
 })
 
 L:SetMiscLocalization({
@@ -475,14 +475,14 @@ L:SetOptionLocalization({
 	specWarnBigBirdSoon	= DBM_CORE_L.AUTO_SPEC_WARN_OPTIONS.soon:format(-7827),
 	timerFlockCD		= DBM_CORE_L.AUTO_TIMER_OPTIONS.nextcount:format(-7348),
 	RangeFrame			= DBM_CORE_L.AUTO_RANGE_OPTION_TEXT:format(10, 138923),
-	ShowNestArrows	= "Показывать спецпредупреждение только для выбранного Вами местоположения гнезда",
-	Never			= "Все гнезда",
-	Northeast		= "Синий - Низ & Верх СВ",
-	Southeast		= "Зеленый - Низ & Верх ЮВ",
-	Southwest		= "Фиолетовый/Красный - Низ ЮЗ & Верх ЮЗ(25) или Верх Центр(10)",
-	West			= "Красный - Низ З & Верх Центр (только 25)",
-	Northwest		= "Желтый - Низ & Верх СЗ (только 25)",
-	Guardians		= "Стражи гнезда"
+	ShowNestArrows		= "Спецпредупреждения только для выбранного Вами гнезда",
+	Never				= "Все гнезда",
+	Northeast			= "Синий — низ & верх СВ",
+	Southeast			= "Зеленый — низ & верх ЮВ",
+	Southwest			= "Фиолетовый/красный — низ ЮЗ & верх ЮЗ (25) или верх центр (10)",
+	West				= "Красный — низ З & верх центр (только 25)",
+	Northwest			= "Желтый — низ & верх СЗ (только 25)",
+	Guardians			= "Стражи гнезда"
 })
 
 L:SetMiscLocalization({
@@ -509,26 +509,26 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization(818)
 
 L:SetWarningLocalization({
-	warnBeamNormal				= "Лучи - |cffff0000Красный|r : >%s<, |cff0000ffСиний|r : >%s<",
-	warnBeamHeroic				= "Лучи - |cffff0000Красный|r : >%s<, |cff0000ffСиний|r : >%s<, |cffffff00Желтый|r : >%s<",
+	warnBeamNormal				= "Лучи — |cffff0000красный|r: >%s<, |cff0000ffсиний|r: >%s<",
+	warnBeamHeroic				= "Лучи — |cffff0000красный|r: >%s<, |cff0000ffсиний|r: >%s<, |cffffff00жёлтый|r: >%s<",
 	warnAddsLeft				= "Туманов осталось: %d",
-	specWarnBlueBeam			= "Синий луч на Вас - избегайте движения!",
+	specWarnBlueBeam			= "Синий луч на Вас — не двигайтесь!",
 	specWarnFogRevealed			= "%s обнаружен!",
 	specWarnDisintegrationBeam	= "%s (%s)"
 })
 
 L:SetOptionLocalization({
-	warnBeam			= "Показывать предупреждение для целей луча",
-	warnAddsLeft		= "Показывать предупреждение для оставшихся туманов",
-	specWarnFogRevealed	= "Показывать спецпредупреждение при обнаружении туманов",
+	warnBeam					= "Предупреждение о целях луча",
+	warnAddsLeft				= "Предупреждение об оставшихся туманах",
+	specWarnFogRevealed			= "Спецпредупреждение при обнаружении тумана",
 	specWarnBlueBeam			= DBM_CORE_L.AUTO_SPEC_WARN_OPTIONS.spell:format(139202),
 	specWarnDisintegrationBeam	= DBM_CORE_L.AUTO_SPEC_WARN_OPTIONS.spell:format(-6882),
-	ArrowOnBeam			= "Показывать стрелку DBM во время $journal:6882, чтобы указать, в каком направлении двигаться",
+	ArrowOnBeam					= "Стрелка DBM во время $journal:6882 (куда двигаться)",
 	SetIconRays					= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(-6891),
 	SetIconLifeDrain			= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(133795),
 	SetIconOnParasite			= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(133597),
-	InfoFrame			= "Показывать информационное окно для кол-ва стаков $spell:133795",
-	SetParticle			= "Автоматически устанавливать минимальную плотность частиц на пулле<br/>(Настройка восстановится после выхода из боя)"
+	InfoFrame					= "Инфофрейм со стаками $spell:133795",
+	SetParticle					= "Ставить минимальную плотность частиц на пулле<br/>(настройка восстановится после боя)"
 })
 
 L:SetMiscLocalization({
@@ -541,13 +541,13 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization(820)
 
 L:SetWarningLocalization({
-	warnDebuffCount	= "Прогресс мутации: %d/5 хороших и %d плохих"
+	warnDebuffCount	= "Мутация: %d/5 хороших, %d плохих"
 })
 
 L:SetOptionLocalization({
-	warnDebuffCount		= "Показывать предупреждение о количестве дебаффов, когда Вы поглощаете лужи",
+	warnDebuffCount		= "Предупреждение о количестве дебаффов при поглощении луж",
 	RangeFrame			= DBM_CORE_L.AUTO_RANGE_OPTION_TEXT_SHORT:format("5/3"),
-	SetIconOnBigOoze	= "Ставить метку на $journal:6969"
+	SetIconOnBigOoze	= "Метка на $journal:6969"
 })
 
 -----------------
@@ -560,7 +560,7 @@ L:SetWarningLocalization({
 })
 
 L:SetOptionLocalization({
-	warnMatterSwapped	= "Показывать предупреждение для целей, которые поменялись местами с помощью $spell:138618",
+	warnMatterSwapped	= "Предупреждение о целях, поменявшихся местами от $spell:138618",
 	SetIconOnFont		= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(138707)
 })
 
@@ -574,14 +574,14 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization(817)
 
 L:SetWarningLocalization({
-	warnDeadZone	= "%s: %s и %s защитованы"
+	warnDeadZone	= "%s: %s и %s защищены"
 })
 
 L:SetOptionLocalization({
 	warnDeadZone			= DBM_CORE_L.AUTO_ANNOUNCE_OPTIONS.spell:format(137229),
 	SetIconOnLightningStorm	= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(136192),
-	RangeFrame	= "Показывать динамическое окно проверки дистанции (10 м.)<br/>Это умная рамка диапазона, которая показывает, когда слишком много объектов находятся слишком близко",
-	InfoFrame	= "Показывать информационное окно для игроков с $spell:136193"
+	RangeFrame				= "Динамическое окно проверки дистанции (10 м)<br/>Показывает, когда слишком много игроков стоят рядом",
+	InfoFrame				= "Инфофрейм для игроков с $spell:136193"
 })
 
 -------------------
@@ -596,8 +596,8 @@ L:SetWarningLocalization({
 })
 
 L:SetTimerLocalization({
-	timerDayCD	= "След. Дневная фаза",
-	timerDuskCD	= "След. Фаза сумерек"
+	timerDayCD	= "След. дневная фаза",
+	timerDuskCD	= "След. фаза сумерек"
 })
 
 L:SetOptionLocalization({
@@ -624,16 +624,16 @@ L:SetWarningLocalization({
 })
 
 L:SetTimerLocalization({
-	timerConduitCD	= "Восст. Первый проводник"
+	timerConduitCD	= "Восст. первый проводник"
 })
 
 L:SetOptionLocalization({
-	specWarnIntermissionSoon	= "Показывать спецпредупреждение перед началом промежуточной фазы",
-	warnDiffusionChainSpread	= "Показывать предупреждение для целей, на которых действует $spell:135991",
-	timerConduitCD				= "Отсчет времени до восстановления способности первого проводника",
+	specWarnIntermissionSoon	= "Спецпредупреждение перед промежуточной фазой",
+	warnDiffusionChainSpread	= "Предупреждение о целях, на которые распространяется $spell:135991",
+	timerConduitCD				= "Таймер перезарядки первого проводника",
 	RangeFrame					= DBM_CORE_L.AUTO_RANGE_OPTION_TEXT_SHORT:format("8/6"),--Для двух разных заклинаний
-	StaticShockArrow			= "Показывать стрелку DBM, когда на ком-то $spell:135695",
-	OverchargeArrow				= "Показывать стрелку DBM, когда на ком-то $spell:136295",
+	StaticShockArrow			= "Стрелка DBM, когда на ком-то $spell:135695",
+	OverchargeArrow				= "Стрелка DBM, когда на ком-то $spell:136295",
 	SetIconOnOvercharge			= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(136295),
 	SetIconOnStaticShock		= DBM_CORE_L.AUTO_ICONS_OPTION_TARGETS:format(135695)
 })
@@ -652,7 +652,7 @@ L:SetWarningLocalization({
 })
 
 L:SetOptionLocalization({
-	specWarnUnstablVitaJump	= "Показывать спецпредупреждение, когда $spell:138297 перепрыгивает на Вас"
+	specWarnUnstablVitaJump	= "Спецпредупреждение, когда $spell:138297 перепрыгивает на Вас"
 })
 
 L:SetMiscLocalization({
@@ -706,7 +706,7 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization(867)
 
 L:SetOptionLocalization({
-	SetIconOnFragment	= "Устанавливать метку на Оскверненный осколок"
+	SetIconOnFragment	= "Метка на Осквернённый осколок"
 })
 
 L:SetMiscLocalization({
@@ -724,15 +724,15 @@ L:SetWarningLocalization({
 })
 
 L:SetTimerLocalization({
-	timerTowerCD		= "След. Башня",
-	timerTowerGruntCD	= "След. Рубака у башни"
+	timerTowerCD		= "След. башня",
+	timerTowerGruntCD	= "След. рубака у башни"
 })
 
 L:SetOptionLocalization({
-	warnTowerOpen		= "Показывать предупреждение, когда башня открывается",
-	warnTowerGrunt		= "Показывать предупреждение, когда появляется новый Рубака у башни",
-	timerTowerCD		= "Отсчет времени до следующего нападения на башню",
-	timerTowerGruntCD	= "Отсчет времени до следующего Рубаки у башни"
+	warnTowerOpen		= "Предупреждение об открытии башни",
+	warnTowerGrunt		= "Предупреждение о появлении рубаки у башни",
+	timerTowerCD		= "Таймер следующей атаки на башню",
+	timerTowerGruntCD	= "Таймер следующего рубаки у башни"
 })
 
 L:SetMiscLocalization({
@@ -812,7 +812,7 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization(851)
 
 L:SetOptionLocalization({
-	RangeFrame	= "Показывать динамическое окно проверки дистанции (10 м.)<br/>(Это умное окно проверки дистанции, которое появляется, когда Вы достигаете порога $spell:143442)"
+	RangeFrame	= "Динамическое окно проверки дистанции (10 м)<br/>(появляется, когда Вы достигаете порога стаков $spell:143442)"
 })
 
 ----------------------------
@@ -831,14 +831,14 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization(853)
 
 L:SetWarningLocalization({
-	specWarnActivatedVulnerable	= "Вы уязвимы к %s - Избегайте!",
-	specWarnMoreParasites		= "Вам нужно больше паразитов - Не блокируйте!"
+	specWarnActivatedVulnerable	= "Вы уязвимы к %s — избегайте!",
+	specWarnMoreParasites		= "Нужно больше паразитов — не блокируйте!"
 })
 
 L:SetOptionLocalization({
 	warnToxicCatalyst			= DBM_CORE_L.AUTO_ANNOUNCE_OPTIONS.spell:format(-8036),
-	specWarnActivatedVulnerable	= "Показывать спецпредупреждение, когда Вы уязвимы к активирующимся идеалам",
-	specWarnMoreParasites		= "Показывать спецпредупреждение, когда Вам нужно больше паразитов",
+	specWarnActivatedVulnerable	= "Спецпредупреждение, когда Вы уязвимы к активирующемуся идеалу",
+	specWarnMoreParasites		= "Спецпредупреждение, когда Вам нужно больше паразитов",
 	yellToxicCatalyst			= DBM_CORE_L.AUTO_YELL_OPTION_TEXT.yell:format(-8036)
 })
 
@@ -872,9 +872,9 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	timerRoleplay		= "Отсчет времени до ролевой игры (Гаррош/Тралл)",
-	RangeFrame			= "Показывать динамическое окно проверки дистанции (8 м.)<br/>(Это умное окно проверки дистанции, которое появляется, когда Вы достигаете порога $spell:147126)",
-	InfoFrame			= "Показывать информационное окно для игроков без снижения урона на переходной фазе"
+	timerRoleplay	= "Таймер ролевой сцены (Гаррош/Тралл)",
+	RangeFrame		= "Динамическое окно проверки дистанции (8 м)<br/>(появляется, когда Вы достигаете порога $spell:147126)",
+	InfoFrame		= "Инфофрейм для игроков без снижения урона на переходной фазе"
 })
 
 L:SetMiscLocalization({

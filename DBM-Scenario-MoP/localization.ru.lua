@@ -13,7 +13,7 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	timerEvent	= "Отсчет времени до окончания варки хмеля"
+	timerEvent	= "Таймер окончания варки хмеля"
 })
 
 L:SetMiscLocalization({
@@ -65,7 +65,7 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	timerBossCD	= "Отсчет времени до появления следующего босса"
+	timerBossCD	= "Таймер появления следующего босса"
 })
 
 L:SetMiscLocalization({
@@ -86,11 +86,11 @@ L = DBM:GetModLocalization("d504")
 L = DBM:GetModLocalization("d616")
 
 L:SetTimerLocalization({
-	timerAddsCD	= "Восст. Призыв Аддов"
+	timerAddsCD	= "Восст. призыв аддов"
 })
 
 L:SetOptionLocalization({
-	timerAddsCD	= "Отсчет времени до восстановления призыва аддов у Чешуйчатого повелителя"
+	timerAddsCD	= "Таймер перезарядки призыва аддов у Чешуйчатого повелителя"
 })
 
 L:SetMiscLocalization({
@@ -125,7 +125,7 @@ L:SetWarningLocalization({
 })
 
 L:SetOptionLocalization({
-	WarnAchFiveAlive	= "Показывать предупреждение, если достижение \"Неубиваемая пятерка\" провалено"
+	WarnAchFiveAlive	= "Предупреждение при провале достижения \"Неубиваемая пятерка\""
 })
 
 ----------------------------
@@ -160,17 +160,17 @@ L = DBM:GetModLocalization("d594")
 
 L:SetWarningLocalization({
 	specWarnLostSouls		= "Заблудшие души!",
-	specWarnEnslavePitLord	= "Властитель преисподней - Поработите демона!"
+	specWarnEnslavePitLord	= "Властитель преисподней — поработите демона!"
 })
 
 L:SetTimerLocalization({
-	timerLostSoulsCD	= "Восст. Заблудшие души"
+	timerLostSoulsCD	= "Восст. заблудшие души"
 })
 
 L:SetOptionLocalization({
-	specWarnLostSouls		= "Показывать спецпредупреждение, когда появляются Заблудшие души",
-	specWarnEnslavePitLord	= "Показывать спецпредупреждение о порабощении демона, когда Властитель преисподней активируется/освобождается",
-	timerLostSoulsCD		= "Отсчет времени до появления следующих Заблудших душ"
+	specWarnLostSouls		= "Спецпредупреждение о появлении Заблудших душ",
+	specWarnEnslavePitLord	= "Спецпредупреждение о порабощении демона при активации/освобождении Властителя преисподней",
+	timerLostSoulsCD		= "Таймер следующих Заблудших душ"
 })
 
 L:SetMiscLocalization({
