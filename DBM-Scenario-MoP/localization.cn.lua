@@ -18,9 +18,9 @@ L:SetOptionLocalization({
 })
 
 L:SetMiscLocalization({
-	BrewStart		= "风暴开始了！准备好。",
-	BorokhulaPull	= "该死了，你这个舌头分岔的滑溜爬虫！",
-	BorokhulaAdds	= "呼叫援助！"
+	BrewStart		= "风暴开始了！准备好。",--zhCN unconfirmed
+	BorokhulaPull	= "该死了，你这个舌头分岔的滑溜爬虫！",--zhCN unconfirmed
+	BorokhulaAdds	= "呼叫援助！"--zhCN unconfirmed
 })
 
 -----------------------
@@ -29,7 +29,7 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization("d589")
 
 L:SetMiscLocalization({
-	ScargashPull	= "你们这些联盟太弱了！"
+	ScargashPull	= "你们这些联盟太弱了！"--zhCN unconfirmed
 })
 
 ---------------------------
@@ -43,7 +43,7 @@ L = DBM:GetModLocalization("d511")
 L = DBM:GetModLocalization("d593")
 
 L:SetMiscLocalization({
-	TelvrakPull	= "赞斐斯永远不会倒下！"
+	TelvrakPull	= "赞斐斯永远不会倒下！"--zhCN unconfirmed
 })
 
 ------------------------------
@@ -70,8 +70,8 @@ L:SetOptionLocalization({
 })
 
 L:SetMiscLocalization({
-	RatEngage	= "是巢穴之母！小心，",
-	BeginAttack	= "我们必须保卫村庄！",
+	RatEngage	= "是巢穴之母！小心，",--zhCN unconfirmed
+	BeginAttack	= "我们必须保卫村庄！",--zhCN unconfirmed
 	Yeti		= "巴塔利战争雪人",
 	Qobi		= "战争使者阔毕"
 })
@@ -95,7 +95,7 @@ L:SetOptionLocalization({
 })
 
 L:SetMiscLocalization({
-	LizardLord	= "那些萨乌洛克在守护洞穴，我们来对付他们。"
+	LizardLord	= "那些萨乌洛克在守护洞穴，我们来对付他们。"--zhCN unconfirmed
 })
 
 ----------------------------
@@ -104,7 +104,7 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization("d647")
 
 L:SetMiscLocalization({
-	summonElemental	= "我的元素们，消灭这些害虫！"
+	summonElemental	= "我的元素们，消灭这些害虫！"--zhCN unconfirmed
 })
 
 ------------------------
@@ -135,8 +135,8 @@ L:SetOptionLocalization({
 L = DBM:GetModLocalization("d649")
 
 L:SetMiscLocalization({
-	XorenthPull	= "所有低等种族都是正统部落的敌人。",
-	ElagloPull	= "蠢货！像你这种废物无法阻止正统的部落！"
+	XorenthPull	= "所有低等种族都是正统部落的敌人。",--zhCN unconfirmed
+	ElagloPull	= "蠢货！像你这种废物无法阻止正统的部落！"--zhCN unconfirmed
 })
 
 ----------------------
@@ -175,7 +175,7 @@ L:SetOptionLocalization({
 })
 
 L:SetMiscLocalization({
-	LostSouls	= "面对注定灭亡的同侪灵魂，术士！"
+	LostSouls	= "面对注定灭亡的同侪灵魂，术士！"--zhCN unconfirmed
 })
 
 -------------------------------
@@ -184,5 +184,5 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization("d745")
 
 L:SetMiscLocalization({
-	Clear	= "做得好！"
+	Clear	= "做得好！"--zhCN unconfirmed
 })
